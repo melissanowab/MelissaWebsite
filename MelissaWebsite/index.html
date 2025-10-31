@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Tailwind CSS -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Melissa's Interests</title>
+</head>
+<body class="bg-pink-50 text-gray-900 flex flex-col min-h-screen">
+
+  <!-- NAV -->
+  <header class="bg-pink-50">
+    <nav class="max-w-6xl mx-auto flex items-center justify-between px-4 py-4" aria-label="Main navigation">
+      <div class="text-sm font-medium text-gray-800">Melissa's Interests</div>
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="index.html" class="text-pink-600 font-medium border-b-2 border-pink-400 pb-1">Home</a>
+        <a href="shows.html" class="text-gray-700 hover:text-pink-600">Shows</a>
+        <a href="food.html" class="text-gray-700 hover:text-pink-600">Food</a>
+        <a href="travel.html" class="text-gray-700 hover:text-pink-600">Travel</a>
+        <a href="travel.html" class="px-3 py-1 rounded-md border border-pink-300 text-pink-700 hover:bg-pink-100 hover:border-pink-400 focus:outline-none focus:ring-2 focus:ring-pink-400 focus:ring-offset-2 focus:ring-offset-pink-50">
+          Recommend a trip
+        </a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="max-w-6xl mx-auto px-4">
+      <div class="relative overflow-hidden rounded-lg bg-purple-200 shadow-md flex items-center justify-center min-h-[280px] md:min-h-[340px]">
+        <img src="images/cosy.jpg" alt="Soft pink cozy bed setup with a notebook, latte and flowers" class="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-multiply"/>
+        <div class="absolute inset-0 bg-gradient-to-tr from-pink-200/70 via-purple-300/60 to-pink-100/40"></div>
+        <div class="relative text-center text-white max-w-xl px-4 py-10">
+          <h1 class="text-3xl md:text-4xl font-semibold">Hi, I'm Melissa</h1>
+          <p class="text-base md:text-lg mt-4 leading-relaxed text-pink-50">
+            Shows I’m obsessed with, food I actually recommend, and the trips I’m planning next. Cozy, dreamy, very Pinterest.
+          </p>
+          <a href="travel.html" class="inline-block bg-pink-600 text-white font-medium text-sm md:text-base mt-6 px-4 py-2 rounded-md shadow hover:bg-pink-700 focus:outline-none focus:ring-2 focus:ring-pink-300 focus:ring-offset-2 focus:ring-offset-pink-200 transition">See my travel plans ✈️</a>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <!-- FEATURED GRID -->
+  <main class="flex-grow">
+    <section class="max-w-6xl mx-auto px-4 pt-12 pb-16">
+      <h2 class="text-2xl font-semibold text-gray-900 mb-6">What I'm into right now</h2>
+      <div class="grid gap-8 md:grid-cols-3">
+
+        <!-- Big left: show -->
+        <article class="md:col-span-2 bg-white rounded-lg border border-purple-200 shadow-sm overflow-hidden">
+          <div class="relative h-64 bg-purple-100">
+            <img src="images/sitp.jpg" alt="The Summer I Turned Pretty poster" class="absolute inset-0 w-full h-full object-cover"/>
+          </div>
+          <div class="p-6">
+            <span class="text-xs inline-block bg-purple-200 text-purple-800 font-medium px-2 py-1 rounded mb-3">Show of the moment</span>
+            <h3 class="text-lg font-semibold text-gray-900">The Summer I Turned Pretty</h3>
+            <p class="text-gray-700 text-sm mt-2 leading-relaxed">Warm lighting, first crush feelings, beach-house energy. Emotional without being dark. My rewatch-in-bed show.</p>
+            <p class="text-gray-800 text-sm font-medium mt-4">Rewatch progress: 50%</p>
+          </div>
+        </article>
+
+        <!-- Right col: food + travel -->
+        <div class="flex flex-col gap-8">
+          <article class="bg-white rounded-lg border border-pink-200 shadow-sm overflow-hidden">
+            <div class="relative h-40 bg-pink-100">
+              <img src="images/bar-iberico.jpg" alt="Tapas plates at Bar Iberico Nottingham" class="absolute inset-0 w-full h-full object-cover"/>
+            </div>
+            <div class="p-6">
+              <span class="text-xs inline-block bg-pink-200 text-pink-800 font-medium px-2 py-1 rounded mb-3">Food obsession</span>
+              <h4 class="text-base font-semibold text-gray-900">Bar Iberico, Nottingham</h4>
+              <p class="text-gray-700 text-sm mt-2 leading-relaxed">Patatas bravas, garlic prawns, croquettes. Shareable plates = elite.</p>
+            </div>
+          </article>
+
+          <article class="bg-white rounded-lg border border-purple-200 shadow-sm overflow-hidden">
+            <div class="relative h-40 bg-purple-100">
+              <img src="images/seoul-street.jpg" alt="Colorful Seoul street signs at night" class="absolute inset-0 w-full h-full object-cover"/>
+            </div>
+            <div class="p-6">
+              <span class="text-xs inline-block bg-purple-200 text-purple-800 font-medium px-2 py-1 rounded mb-3">Next trip</span>
+              <h4 class="text-base font-semibold text-gray-900">Korea for my birthday 🇰🇷</h4>
+              <p class="text-gray-700 text-sm mt-2 leading-relaxed">Seoul cafés, KBBQ, skincare shopping, night views. That’s the plan.</p>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ICON BLURBS -->
+    <section class="max-w-6xl mx-auto px-4 pb-20">
+      <h2 class="text-2xl font-semibold text-gray-900 mb-8">A little about me</h2>
+      <div class="grid gap-10 md:grid-cols-2 text-gray-900">
+        <div class="flex items-start gap-4"><div class="text-2xl bg-pink-200 text-pink-800 rounded-md w-10 h-10 flex items-center justify-center">🍽️</div><div><h3 class="text-base font-semibold">Foodie</h3><p class="text-gray-700 text-sm">Tapas girl through and through. I plan days around eating.</p></div></div>
+        <div class="flex items-start gap-4"><div class="text-2xl bg-purple-200 text-purple-800 rounded-md w-10 h-10 flex items-center justify-center">✈️</div><div><h3 class="text-base font-semibold">Traveller energy</h3><p class="text-gray-700 text-sm">Hong Kong’s neon nights stole my heart. Korea is next.</p></div></div>
+        <div class="flex items-start gap-4"><div class="text-2xl bg-pink-200 text-pink-800 rounded-md w-10 h-10 flex items-center justify-center">📺</div><div><h3 class="text-base font-semibold">Comfort shows</h3><p class="text-gray-700 text-sm">Romance, drama, pretty cinematography. I love a slow burn.</p></div></div>
+        <div class="flex items-start gap-4"><div class="text-2xl bg-purple-200 text-purple-800 rounded-md w-10 h-10 flex items-center justify-center">🎂</div><div><h3 class="text-base font-semibold">Birthday mission</h3><p class="text-gray-700 text-sm">Seoul birthday. Cafés, KBBQ, skincare, city lights.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-pink-200 bg-pink-50">
+    <div class="max-w-6xl mx-auto px-4 py-10 text-sm text-gray-700">
+      <div class="md:flex md:justify-between md:items-start gap-8">
+        <div class="mb-8 md:mb-0"><div class="font-medium text-gray-900 mb-4">Melissa's Interests</div><div class="flex gap-4 text-xl text-pink-700" aria-label="Social icons"><span>💬</span><span>📸</span><span>🎧</span><span>✈️</span></div></div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-8">
+          <div><div class="font-medium text-gray-900 mb-3">Shows</div><ul class="space-y-2"><li><a href="shows.html" class="hover:text-pink-600">Current fave</a></li><li><a href="shows.html" class="hover:text-pink-600">Watchlist</a></li></ul></div>
+          <div><div class="font-medium text-gray-900 mb-3">Food</div><ul class="space-y-2"><li><a href="food.html" class="hover:text-pink-600">Bar Iberico</a></li><li><a href="food.html" class="hover:text-pink-600">Tapas obsession</a></li></ul></div>
+          <div><div class="font-medium text-gray-900 mb-3">Travel</div><ul class="space-y-2"><li><a href="travel.html" class="hover:text-pink-600">Hong Kong</a></li><li><a href="travel.html" class="hover:text-pink-600">Korea plan</a></li></ul></div>
+        </div>
+      </div>
+      <p class="text-pink-700 text-xs mt-10">© 2025 Melissa. Built with HTML and Tailwind CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
